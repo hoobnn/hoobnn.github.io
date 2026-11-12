@@ -1,20 +1,44 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <title>LiveTranslate Bridge</title>
-    <link>https://github.com/hoobnn/livetranslate-bridge</link>
+    <title>Verelay</title>
+    <link>https://github.com/hoobnn/verelay</link>
     <item>
+      <title>v1.3.0</title>
+      <pubDate>Thu, 12 Nov 2026 09:02:14 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.3.0</sparkle:fullReleaseNotesLink>
+      <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;# Verelay 1.3.0
+
+LiveTranslate Bridge 正式更名为 **Verelay**，并启用全新的应用图标和宣传图。
+
+- 应用、工程、安装包与主页统一采用 Verelay。
+- 保留原有设置、API Key、会话历史和录音；无需重新配置。
+- GitHub 仓库迁至 [hoobnn/verelay](https://github.com/hoobnn/verelay)，旧仓库链接继续重定向。
+- Homebrew 包名改为 `verelay`，tap 提供旧包名迁移映射。
+- 旧版自动更新入口保留兼容更新源，更新到本版后使用新的更新地址。
+
+```sh
+brew install --cask hoobnn/tap/verelay
+```
+
+已安装旧包的 Homebrew 用户可先运行 `brew update`，再运行 `brew upgrade --cask verelay`。&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.3.0/Verelay-1.3.0-macOS.zip" length="4987941" type="application/octet-stream" sparkle:edSignature="8X6vuB1NLgs1PgMrE6rpRP53ymb6P6jdPyazaslqoxunXBLLGRb324H72SYWx4gd7cmMWGGwHz/n6v1VnTFvDQ==" />
+    </item>
+  <item>
       <title>v1.2.1</title>
       <pubDate>Sat, 31 Oct 2026 01:08:02 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/livetranslate-bridge/releases/tag/v1.2.1</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"># LiveTranslate Bridge 1.2.1
+      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.2.1</sparkle:fullReleaseNotesLink>
+      <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;# LiveTranslate Bridge 1.2.1
 
 - 将开发工具链的 fast-uri 升至 3.1.9，修复 URI 解析与规范化安全问题。
-- 此次升级不改变翻译、音频采集或 AI 代聊行为。</pre>]]></description>
-      <enclosure url="https://github.com/hoobnn/livetranslate-bridge/releases/download/v1.2.1/LiveTranslateBridge-1.2.1-macOS.zip" length="4801463" type="application/octet-stream" sparkle:edSignature="eN6gSQDokQ6KWFD67DUH9F0GBr9lC/XYbC6tgEvA++szAziczJNYUlUrg9PxWE2QoBgw/hZtJLeU/mBsnRMjAw==" />
+- 此次升级不改变翻译、音频采集或 AI 代聊行为。&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.2.1/LiveTranslateBridge-1.2.1-macOS.zip" length="4801463" type="application/octet-stream" sparkle:edSignature="eN6gSQDokQ6KWFD67DUH9F0GBr9lC/XYbC6tgEvA++szAziczJNYUlUrg9PxWE2QoBgw/hZtJLeU/mBsnRMjAw==" />
     </item>
     <item>
       <title>v1.2.0</title>
@@ -22,8 +46,8 @@
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/livetranslate-bridge/releases/tag/v1.2.0</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif">新增豆包同声传译 2.0 和 AI 代聊。
+      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.2.0</sparkle:fullReleaseNotesLink>
+      <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;新增豆包同声传译 2.0 和 AI 代聊。
 
 ## 新增
 
@@ -43,8 +67,8 @@ brew install --cask hoobnn/tap/livetranslate-bridge
 
 或下载下方经过签名和公证的 dmg。
 
-要求 macOS 27 或更高版本、Apple Silicon。</pre>]]></description>
-      <enclosure url="https://github.com/hoobnn/livetranslate-bridge/releases/download/v1.2.0/LiveTranslateBridge-1.2.0-macOS.zip" length="4801454" type="application/octet-stream" sparkle:edSignature="hWLIxoFVYQ1t3nA7NzfUN1jwI1WhiSMbIO5AQkO2PsGVDeIHQFDo6FP14qfw2KuyA15UMnkuegbnLnO7PdMyAA==" />
+要求 macOS 27 或更高版本、Apple Silicon。&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.2.0/LiveTranslateBridge-1.2.0-macOS.zip" length="4801454" type="application/octet-stream" sparkle:edSignature="hWLIxoFVYQ1t3nA7NzfUN1jwI1WhiSMbIO5AQkO2PsGVDeIHQFDo6FP14qfw2KuyA15UMnkuegbnLnO7PdMyAA==" />
     </item>
     <item>
       <title>v1.1.1</title>
@@ -52,8 +76,8 @@ brew install --cask hoobnn/tap/livetranslate-bridge
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/livetranslate-bridge/releases/tag/v1.1.1</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif">产品名统一为 LiveTranslate Bridge。
+      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.1.1</sparkle:fullReleaseNotesLink>
+      <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;产品名统一为 LiveTranslate Bridge。
 
 ## 变更
 
@@ -71,8 +95,8 @@ brew install --cask hoobnn/tap/livetranslate-bridge
 
 或下载下方经过签名和公证的 dmg。
 
-要求 macOS 27 或更高版本、Apple Silicon。</pre>]]></description>
-      <enclosure url="https://github.com/hoobnn/livetranslate-bridge/releases/download/v1.1.1/LiveTranslateBridge-1.1.1-macOS.zip" length="4355881" type="application/octet-stream" sparkle:edSignature="9ZkOPrK4r0dI1DGtv9oXp6qwsyNMSaahXker/xLOg/RAmcLwY5qxlJqCGfsdpFQdwUcuNoJONe4beiEXse1BCA==" />
+要求 macOS 27 或更高版本、Apple Silicon。&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.1.1/LiveTranslateBridge-1.1.1-macOS.zip" length="4355881" type="application/octet-stream" sparkle:edSignature="9ZkOPrK4r0dI1DGtv9oXp6qwsyNMSaahXker/xLOg/RAmcLwY5qxlJqCGfsdpFQdwUcuNoJONe4beiEXse1BCA==" />
     </item>
     <item>
       <title>v1.1.0</title>
@@ -80,8 +104,8 @@ brew install --cask hoobnn/tap/livetranslate-bridge
       <sparkle:version>2</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/livetranslate-bridge/releases/tag/v1.1.0</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif">新增应用内更新和会话录音。
+      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.1.0</sparkle:fullReleaseNotesLink>
+      <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;新增应用内更新和会话录音。
 
 ## 新增
 
@@ -100,8 +124,8 @@ brew install --cask hoobnn/tap/livetranslate-bridge
 
 或下载下方经过签名和公证的 dmg。
 
-要求 macOS 27 或更高版本、Apple Silicon。</pre>]]></description>
-      <enclosure url="https://github.com/hoobnn/livetranslate-bridge/releases/download/v1.1.0/LiveTranslateBridge-1.1.0-macOS.zip" length="4355828" type="application/octet-stream" sparkle:edSignature="rlOnXR5lH/zJ34Go0HzrZe9e2Z94KK+PGiEdmB3k9XWmZI7xlJ+g+3wC+zFKEbL/hfKbWrGEzDGoNqZeSs+nCQ==" />
+要求 macOS 27 或更高版本、Apple Silicon。&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.1.0/LiveTranslateBridge-1.1.0-macOS.zip" length="4355828" type="application/octet-stream" sparkle:edSignature="rlOnXR5lH/zJ34Go0HzrZe9e2Z94KK+PGiEdmB3k9XWmZI7xlJ+g+3wC+zFKEbL/hfKbWrGEzDGoNqZeSs+nCQ==" />
     </item>
   </channel>
 </rss>
