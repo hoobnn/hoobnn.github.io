@@ -9,7 +9,7 @@
       <sparkle:version>6</sparkle:version>
       <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.3.0</sparkle:fullReleaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/1.3.0</sparkle:fullReleaseNotesLink>
       <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;# Verelay 1.3.0
 
 LiveTranslate Bridge 正式更名为 **Verelay**，并启用全新的应用图标和宣传图。
@@ -25,50 +25,7 @@ brew install --cask hoobnn/tap/verelay
 ```
 
 已安装旧包的 Homebrew 用户可先运行 `brew update`，再运行 `brew upgrade --cask verelay`。&lt;/pre&gt;</description>
-      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.3.0/Verelay-1.3.0-macOS.zip" length="4987941" type="application/octet-stream" sparkle:edSignature="8X6vuB1NLgs1PgMrE6rpRP53ymb6P6jdPyazaslqoxunXBLLGRb324H72SYWx4gd7cmMWGGwHz/n6v1VnTFvDQ==" />
-    </item>
-  <item>
-      <title>v1.2.1</title>
-      <pubDate>Sat, 31 Oct 2026 01:08:02 +0000</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.2.1</sparkle:fullReleaseNotesLink>
-      <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;# LiveTranslate Bridge 1.2.1
-
-- 将开发工具链的 fast-uri 升至 3.1.9，修复 URI 解析与规范化安全问题。
-- 此次升级不改变翻译、音频采集或 AI 代聊行为。&lt;/pre&gt;</description>
-      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.2.1/LiveTranslateBridge-1.2.1-macOS.zip" length="4801463" type="application/octet-stream" sparkle:edSignature="eN6gSQDokQ6KWFD67DUH9F0GBr9lC/XYbC6tgEvA++szAziczJNYUlUrg9PxWE2QoBgw/hZtJLeU/mBsnRMjAw==" />
-    </item>
-    <item>
-      <title>v1.2.0</title>
-      <pubDate>Tue, 27 Oct 2026 13:36:13 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/hoobnn/verelay/releases/tag/v1.2.0</sparkle:fullReleaseNotesLink>
-      <description>&lt;pre style="white-space: pre-wrap; font: 13px -apple-system, sans-serif"&gt;新增豆包同声传译 2.0 和 AI 代聊。
-
-## 新增
-
-- **豆包同声传译 2.0**：「设置 › 凭据」可把翻译服务切换为火山引擎豆包同声传译 2.0，支持中、英、日、法、德、西互译（其中一方须为中文或英语）；打开「克隆声音」后用说话人自己的音色播报译文。原有百炼翻译不受影响。
-- **AI 代聊**：按通话目标和参考资料，用对方的语言替你应答，字幕板实时显示双方内容。随时开口或点「接管」即可介入，点「交还给 AI」后它会带上最近的对话和你的更正继续。默认使用豆包端到端实时语音（当前支持中英通话），也可切换到「Chat + 豆包 TTS」模式。
-- **实时语音声纹训练**：在「设置 › AI 代聊」上传本人录音训练音色、查询状态，成功后用于实时通话。需要 API Key 开通音色服务和声音复刻权限。
-
-配置步骤见 [README](https://github.com/hoobnn/livetranslate-bridge#ai-代聊)。已安装 1.1.x 的用户会收到应用内更新提示；Homebrew 用户也可执行 `brew upgrade --cask livetranslate-bridge`。
-
-完整变更见 [CHANGELOG](https://github.com/hoobnn/livetranslate-bridge/blob/main/CHANGELOG.md#120---2026-10-27)。
-
-## 安装
-
-```bash
-brew install --cask hoobnn/tap/livetranslate-bridge
-```
-
-或下载下方经过签名和公证的 dmg。
-
-要求 macOS 27 或更高版本、Apple Silicon。&lt;/pre&gt;</description>
-      <enclosure url="https://github.com/hoobnn/verelay/releases/download/v1.2.0/LiveTranslateBridge-1.2.0-macOS.zip" length="4801454" type="application/octet-stream" sparkle:edSignature="hWLIxoFVYQ1t3nA7NzfUN1jwI1WhiSMbIO5AQkO2PsGVDeIHQFDo6FP14qfw2KuyA15UMnkuegbnLnO7PdMyAA==" />
+      <enclosure url="https://github.com/hoobnn/verelay/releases/download/1.3.0/Verelay-1.3.0-macOS.zip" length="4987941" type="application/octet-stream" sparkle:edSignature="8X6vuB1NLgs1PgMrE6rpRP53ymb6P6jdPyazaslqoxunXBLLGRb324H72SYWx4gd7cmMWGGwHz/n6v1VnTFvDQ==" />
     </item>
     <item>
       <title>v1.1.1</title>
